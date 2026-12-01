@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vivian Dorene Akiru | Fullstack Developer, AI Specialist & Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- STICKY DARK/NAVY HEADER (MATCHING FOOTER) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo">
+        Vivian Dorene <span>Akiru</span>
+      </a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#stack">Tech & Tools</a>
+        <a href="#work">Selected Work</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact" class="nav-cta">Let's Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- FIRST PAGE / HERO SECTION (CENTERED CIRCULAR PORTRAIT + 7 LIVE CROSSES) -->
+  <section class="hero-section" id="hero">
+    <!-- 7 Live Animated Tech Crosses -->
+    <div class="tech-cross cross-1 parallax-cross" data-speed="0.03" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M11 2h2v9h9v2h-9v9h-2v-9H2v-2h9z"/></svg>
+    </div>
+    <div class="tech-cross cross-2 parallax-cross" data-speed="-0.04" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M11 2h2v9h9v2h-9v9h-2v-9H2v-2h9z"/></svg>
+    </div>
+    <div class="tech-cross cross-3 parallax-cross" data-speed="0.05" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M11 2h2v9h9v2h-9v9h-2v-9H2v-2h9z"/></svg>
+    </div>
+    <div class="tech-cross cross-4 parallax-cross" data-speed="-0.05" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M11 2h2v9h9v2h-9v9h-2v-9H2v-2h9z"/></svg>
+    </div>
+    <div class="tech-cross cross-5 parallax-cross" data-speed="0.03" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M11 2h2v9h9v2h-9v9h-2v-9H2v-2h9z"/></svg>
+    </div>
+    <div class="tech-cross cross-6 parallax-cross" data-speed="-0.03" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M11 2h2v9h9v2h-9v9h-2v-9H2v-2h9z"/></svg>
+    </div>
+    <div class="tech-cross cross-7 parallax-cross" data-speed="0.04" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M11 2h2v9h9v2h-9v9h-2v-9H2v-2h9z"/></svg>
+    </div>
+
+    <div class="container hero-centered">
+      <!-- Dead-Center Circular Portrait -->
+      <div class="hero-portrait-wrapper" id="portraitWrapper">
+        <div class="portrait-ring"></div>
+        <img
+          src="my picture.png"
+          alt="Vivian Dorene Akiru - Fullstack Developer & AI Specialist"
+          onerror="this.src='https://placehold.co/400x400/1E3A5F/FFFFFF?text=Vivian+Akiru'"
+        />
+      </div>
+
+      <!-- Emerald Status Badge -->
+      <div class="status-badge">
+        <span class="status-dot"></span>
+        Available for Fullstack, AI & Design Projects
+      </div>
+
+      <h1 class="hero-title">
+        Bridging Code, Artificial Intelligence, Data & Design.
+      </h1>
+
+      <p class="hero-subtitle">
+        Hi, I'm <strong>Vivian Dorene Akiru</strong>—a Fullstack Developer (Python, PHP, React, Node.js, JS), AI Specialist, Data Analyst, and Web & Graphic Designer crafting intelligent, scalable digital solutions.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">Explore My Work</a>
+        <a href="#contact" class="btn btn-outline-light">Let's Connect</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAVY BOX 1: ABOUT & VALUE EDGE -->
+  <section class="section-white">
+    <div class="container">
+      <div class="navy-feature-box reveal">
+        <div class="box-cross box-cross-tl" aria-hidden="true">+</div>
+        <div class="box-cross box-cross-br" aria-hidden="true">+</div>
+        <div class="navy-box-grid">
+          <div>
+            <span class="pill-emerald">Multidisciplinary Edge</span>
+            <h2>One Partner From Database Architecture to Brand Identity.</h2>
+          </div>
+          <p class="navy-box-text">
+            Instead of juggling separate developers, AI consultants, analysts, and designers, you get unified execution. I engineer robust backends, automate repetitive workflows with AI, uncover insights from complex datasets, and wrap everything in clean, human-centered design.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="section-slate" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="pill-navy">What I Offer</span>
+        <h2>Services & Capabilities</h2>
+        <p>Practical engineering, smart AI automation, and refined visual design tailored to your goals.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-icon">01</div>
+          <h3>Fullstack Web & App Development</h3>
+          <p>End-to-end web applications, custom client portals, RESTful APIs, and scalable databases engineered with <strong>Python, PHP, React, Node.js, and JavaScript</strong>.</p>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">02</div>
+          <h3>AI Integration & Workflow Automation</h3>
+          <p>Custom AI chatbots and assistants, LLM feature integration, prompt engineering, and automated business pipelines that save hours of manual work.</p>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">03</div>
+          <h3>Data Analysis & Reporting Dashboards</h3>
+          <p>Data cleaning, exploratory statistical analysis, SQL querying, and interactive browser-based analytics dashboards that turn raw numbers into clear KPIs.</p>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">04</div>
+          <h3>Web Design & UI/UX</h3>
+          <p>Responsive, accessible, and fast-loading websites designed around clear user journeys and modern interface standards.</p>
+        </article>
+
+        <article class="service-card service-card-wide reveal">
+          <div class="service-icon">05</div>
+          <h3>Graphic Design & Brand Identity</h3>
+          <p>Cohesive visual systems, logos, pitch decks, social media graphics, and marketing collateral that give your brand an unmistakable presence.</p>
+        </article>
+      </div>
+
+      <!-- NAVY BOX 2: 3-STEP WORKFLOW -->
+      <div class="process-row reveal">
+        <div class="navy-step-card">
+          <span class="step-num">01.</span>
+          <h4>Discover & Strategize</h4>
+          <p>Audit your technical requirements, data bottlenecks, or brand vision to map a clear, practical execution plan.</p>
+        </div>
+        <div class="navy-step-card">
+          <span class="step-num">02.</span>
+          <h4>Build, Train & Design</h4>
+          <p>Develop clean fullstack code, integrate tailored AI workflows, analyze data, and craft responsive interfaces.</p>
+        </div>
+        <div class="navy-step-card">
+          <span class="step-num">03.</span>
+          <h4>Launch & Optimize</h4>
+          <p>Deploy production-ready solutions with thorough testing, documentation, and ongoing advisory support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAVY BOX 3: TECH & DESIGN STACK -->
+  <section class="section-white" id="stack">
+    <div class="container">
+      <div class="navy-feature-box reveal">
+        <div class="box-cross box-cross-tr" aria-hidden="true">+</div>
+        <div class="section-header light-header">
+          <span class="pill-emerald">Core Toolkit</span>
+          <h2>Tech, AI, Data & Design Stack</h2>
+          <p>The languages, frameworks, and creative platforms powering my work.</p>
+        </div>
+
+        <div class="stack-grid">
+          <div class="glass-tile">
+            <span class="tile-tag">Fullstack Development</span>
+            <h4>Languages & Frameworks</h4>
+            <p>Python, PHP, JavaScript (ES6+), TypeScript, React, Node.js, Express, Next.js, Django, Flask, HTML5, CSS3 & REST APIs.</p>
+          </div>
+
+          <div class="glass-tile">
+            <span class="tile-tag">Artificial Intelligence</span>
+            <h4>AI & Automation</h4>
+            <p>OpenAI & Gemini APIs, Custom AI Chatbots & Agents, Prompt Engineering, Make, Zapier, n8n & AI Rapid Prototyping.</p>
+          </div>
+
+          <div class="glass-tile">
+            <span class="tile-tag">Data Science</span>
+            <h4>Databases & Analytics</h4>
+            <p>PostgreSQL, MySQL, SQLite, MongoDB, Python (Pandas, NumPy, Matplotlib, Seaborn), Excel/Sheets & Power BI.</p>
+          </div>
+
+          <div class="glass-tile">
+            <span class="tile-tag">Creative & UI</span>
+            <h4>Web & Graphic Design</h4>
+            <p>UI/UX Wireframing, Responsive CSS Grid/Flexbox, Tailwind CSS, Figma, Canva, Adobe Photoshop & Illustrator.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTED WORK SECTION (COMPACT 3x3 GRID & SMALL SPENDWISE CARD) -->
+  <section class="section-slate" id="work">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="pill-navy">Portfolio</span>
+        <h2>Selected Work</h2>
+        <p>Filter by discipline to explore live web apps, AI automation, data dashboards, and UI/UX design.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs reveal" role="tablist">
+        <button class="filter-btn active" data-filter="all">All Work</button>
+        <button class="filter-btn" data-filter="live-web">Live Apps (2)</button>
+        <button class="filter-btn" data-filter="ai-auto">AI & Automation (1)</button>
+        <button class="filter-btn" data-filter="data">Data Analytics (1)</button>
+        <button class="filter-btn" data-filter="ui-ux">UI/UX Design (4)</button>
+      </div>
+
+        <!-- Live App #1: Sassy Pads (Compact Card) -->
+        <article class="work-card-item reveal" data-category="live-web">
+          <div class="work-card-thumb thumb-navy">
+            <img src="sassy.png" alt="Sassy Pads Dashboard" onerror="this.style.display='none'; this.parentElement.innerHTML='<span>Sassy Pads</span>';" />
+          </div>
+          <div class="work-card-body">
+            <span class="project-tag">Live Web App</span>
+            <h3>Sassy Pads</h3>
+            <p>We are dedicated to providing sanitary pads that women can trust, allowing them to go about their daily lives with confidence and peace of mind. At Sassy, we believe in empowering women with the best menstrual care options available, and our commitment to quality reflects this belief in every product we offer.</p>
+            <div class="project-links">
+              <a href="https://mysassypad.com/" target="_blank" rel="noopener" class="link-btn">Live ↗</a>
+              <button type="button" class="link-btn muted-link open-modal-btn"
+                data-title="Sassy Pads — Sanitary Towel Company"
+                data-category="Live Web App"
+                data-stack="HTML5, CSS Grid, JavaScript"
+                data-description="A sanitary towel company that manufactures pads for girls and women.">
+                Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Live App #2 -->
+        <article class="work-card-item reveal" data-category="live-web">
+          <div class="work-card-thumb thumb-dark">
+            <span>Live App #2</span>
+          </div>
+          <div class="work-card-body">
+            <span class="project-tag">Live Web App</span>
+            <h3>Live Web Application #2</h3>
+            <p>Short description of your second live deployed app and core stack.</p>
+            <div class="project-links">
+              <a href="https://your-live-link-2.com" target="_blank" rel="noopener" class="link-btn">Live Demo ↗</a>
+              <button class="link-btn muted-link open-modal-btn"
+                data-title="Live Web Application #2"
+                data-category="Live Web App"
+                data-stack="Python / PHP / React / JS"
+                data-description="Case study details for your second live application.">
+                Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- AI Integration & Workflow Automation -->
+        <article class="work-card-item reveal" data-category="ai-auto">
+          <div class="work-card-thumb thumb-navy">
+            <span>AI & Automation</span>
+          </div>
+          <div class="work-card-body">
+            <span class="project-tag">AI & Workflow Automation</span>
+            <h3>AI Automation Workflow</h3>
+            <p>AI-powered assistant or automated pipeline streamlining repetitive tasks.</p>
+            <div class="project-links">
+              <a href="https://your-ai-project-link.com" target="_blank" rel="noopener" class="link-btn">Live Demo ↗</a>
+              <button class="link-btn muted-link open-modal-btn"
+                data-title="AI Integration & Workflow Automation"
+                data-category="AI & Workflow Automation"
+                data-stack="Python, LLM APIs, Automation"
+                data-description="Workflow triggers, prompts, and automation details.">
+                Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Data Analysis & Reporting Dashboards -->
+        <article class="work-card-item reveal" data-category="data">
+          <div class="work-card-thumb thumb-dark">
+            <span>Data Dashboard</span>
+          </div>
+          <div class="work-card-body">
+            <span class="project-tag">Data Analysis & Dashboards</span>
+            <h3>Data & Reporting Dashboard</h3>
+            <p>Cleaned and analyzed datasets with Python & SQL into clear KPI views.</p>
+            <div class="project-links">
+              <a href="https://your-dashboard-link.com" target="_blank" rel="noopener" class="link-btn">Live Demo ↗</a>
+              <button class="link-btn muted-link open-modal-btn"
+                data-title="Data Analysis & Reporting Dashboard"
+                data-category="Data Analysis & Dashboards"
+                data-stack="Python, Pandas, SQL, Charts"
+                data-description="Data cleaning, analysis findings, and reporting overview.">
+                Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- UI/UX Design #1 -->
+        <article class="work-card-item reveal" data-category="ui-ux">
+          <div class="work-card-thumb thumb-navy">
+            <span>UI/UX #1</span>
+          </div>
+          <div class="work-card-body">
+            <span class="project-tag">UI/UX Design</span>
+            <h3>UI/UX Design Project #1</h3>
+            <p>Wireframes, user flows, and interactive prototype for intuitive navigation.</p>
+            <div class="project-links">
+              <a href="https://your-figma-or-prototype-1.com" target="_blank" rel="noopener" class="link-btn">Live Demo ↗</a>
+              <button class="link-btn muted-link open-modal-btn"
+                data-title="UI/UX Design Project #1"
+                data-category="UI/UX Design"
+                data-stack="Figma, Wireframing, Prototyping"
+                data-description="UI/UX process and prototype details.">
+                Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- UI/UX Design #2 -->
+        <article class="work-card-item reveal" data-category="ui-ux">
+          <div class="work-card-thumb thumb-dark">
+            <span>UI/UX #2</span>
+          </div>
+          <div class="work-card-body">
+            <span class="project-tag">UI/UX Design</span>
+            <h3>UI/UX Design Project #2</h3>
+            <p>Responsive web and mobile interface system with clear hierarchy.</p>
+            <div class="project-links">
+              <a href="https://your-figma-or-prototype-2.com" target="_blank" rel="noopener" class="link-btn">Live Demo ↗</a>
+              <button class="link-btn muted-link open-modal-btn"
+                data-title="UI/UX Design Project #2"
+                data-category="UI/UX Design"
+                data-stack="Figma, Design System, UI"
+                data-description="UI/UX process and prototype details.">
+                Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- UI/UX Design #3 -->
+        <article class="work-card-item reveal" data-category="ui-ux">
+          <div class="work-card-thumb thumb-navy">
+            <span>UI/UX #3</span>
+          </div>
+          <div class="work-card-body">
+            <span class="project-tag">UI/UX Design</span>
+            <h3>UI/UX Design Project #3</h3>
+            <p>Dashboard and product workflow design built to reduce user friction.</p>
+            <div class="project-links">
+              <a href="https://your-figma-or-prototype-3.com" target="_blank" rel="noopener" class="link-btn">Live Demo ↗</a>
+              <button class="link-btn muted-link open-modal-btn"
+                data-title="UI/UX Design Project #3"
+                data-category="UI/UX Design"
+                data-stack="Figma, UX Audit, Components"
+                data-description="UI/UX process and prototype details.">
+                Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- UI/UX Design #4 -->
+        <article class="work-card-item reveal" data-category="ui-ux">
+          <div class="work-card-thumb thumb-dark">
+            <span>UI/UX #4</span>
+          </div>
+          <div class="work-card-body">
+            <span class="project-tag">UI/UX Design</span>
+            <h3>UI/UX Design Project #4</h3>
+            <p>Mobile-first interface with clean onboarding and typography.</p>
+            <div class="project-links">
+              <a href="https://your-figma-or-prototype-4.com" target="_blank" rel="noopener" class="link-btn">Live Demo ↗</a>
+              <button class="link-btn muted-link open-modal-btn"
+                data-title="UI/UX Design Project #4"
+                data-category="UI/UX Design"
+                data-stack="Figma, Mobile UI, Prototype"
+                data-description="UI/UX process and prototype details.">
+                Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slot #9 (Completes a 3x3 Grid) -->
+        <article class="work-card-item reveal" data-category="live-web">
+          <div class="work-card-thumb thumb-navy">
+            <span>More Work</span>
+          </div>
+          <div class="work-card-body">
+            <span class="project-tag">Portfolio</span>
+            <h3>Additional Case Study / Archive</h3>
+            <p>Replace this 9th card with an extra prototype, script, or case study to complete a full 3x3 grid.</p>
+            <div class="project-links">
+              <a href="https://github.com/doreneakiru-cyber" target="_blank" rel="noopener" class="link-btn">GitHub ↗</a>
+              <button class="link-btn muted-link open-modal-btn"
+                data-title="GitHub & Case Study Archive"
+                data-category="Portfolio"
+                data-stack="Git, GitHub, Fullstack"
+                data-description="Explore additional repositories and builds on GitHub.">
+                Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION (SCREENSHOT BOX ON TOP + WORDS BELOW) -->
+  <section class="section-white" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="pill-emerald">Client Feedback</span>
+        <h2>Trusted by Founders, Teams & Collaborators</h2>
+        <p>Verified screenshots and notes from projects across development, AI automation, data, and design.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <article class="testimonial-card reveal">
+          <div class="screenshot-box" data-img="testimonial-1.jpg" title="Click to enlarge screenshot">
+            <span class="verified-badge">Verified Feedback</span>
+            <img
+              src="testimonial-1.jpg"
+              alt="Client feedback screenshot for Fullstack & AI project"
+              onerror="this.src='https://placehold.co/600x375/F1F5F9/1E3A5F?text=Client+Screenshot+1+(Click+to+Preview)'"
+            />
+          </div>
+          <div class="testimonial-content">
+            <div class="quote-mark">“</div>
+            <p class="testimonial-quote">
+              Vivian transformed our manual workflow into a sleek fullstack web tool with AI summaries built right in. Her communication and technical speed were unmatched.
+            </p>
+            <div class="testimonial-footer">
+              <div>
+                <strong>Sarah M.</strong>
+                <span>Operations Lead</span>
+              </div>
+              <span class="service-pill">Fullstack & AI</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimonial 2 -->
+        <article class="testimonial-card reveal">
+          <div class="screenshot-box" data-img="testimonial-2.jpg" title="Click to enlarge screenshot">
+            <span class="verified-badge">Verified Feedback</span>
+            <img
+              src="testimonial-2.jpg"
+              alt="Client feedback screenshot for Data Analytics project"
+              onerror="this.src='https://placehold.co/600x375/F1F5F9/1E3A5F?text=Client+Screenshot+2+(Click+to+Preview)'"
+            />
+          </div>
+          <div class="testimonial-content">
+            <div class="quote-mark">“</div>
+            <p class="testimonial-quote">
+              She took thousands of messy spreadsheet records and delivered a crystal-clear Python analysis and dashboard that immediately guided our quarterly strategy.
+            </p>
+            <div class="testimonial-footer">
+              <div>
+                <strong>David K.</strong>
+                <span>Program Coordinator</span>
+              </div>
+              <span class="service-pill">Data Analysis</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimonial 3 -->
+        <article class="testimonial-card reveal">
+          <div class="screenshot-box" data-img="testimonial-3.jpg" title="Click to enlarge screenshot">
+            <span class="verified-badge">Verified Feedback</span>
+            <img
+              src="testimonial-3.jpg"
+              alt="Client feedback screenshot for Web & Brand Design project"
+              onerror="this.src='https://placehold.co/600x375/F1F5F9/1E3A5F?text=Client+Screenshot+3+(Click+to+Preview)'"
+            />
+          </div>
+          <div class="testimonial-content">
+            <div class="quote-mark">“</div>
+            <p class="testimonial-quote">
+              From our brand color system to our responsive website launch, Vivian brought rare creative polish and strong technical execution to every detail.
+            </p>
+            <div class="testimonial-footer">
+              <div>
+                <strong>Amina O.</strong>
+                <span>Startup Founder</span>
+              </div>
+              <span class="service-pill">Web & Design</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- NAVY BOX 5: CREDENTIALS & MILESTONES -->
+      <div class="navy-feature-box milestones-box reveal">
+        <div class="box-cross box-cross-tr" aria-hidden="true">+</div>
+        <div class="section-header light-header">
+          <span class="pill-emerald">Credentials & Track Record</span>
+          <h2>Education, Certifications & Impact</h2>
+        </div>
+        <div class="milestones-grid">
+          <div class="glass-tile">
+            <span class="milestone-highlight">BSc. IT</span>
+            <h4>University of Nairobi</h4>
+            <p>Bachelor's Degree in Information Technology with strong foundations in databases & software engineering.</p>
+          </div>
+          <div class="glass-tile">
+            <span class="milestone-highlight">Certified</span>
+            <h4>One Young World Academy</h4>
+            <p>Global & Planetary Security Certification focused on sustainable innovation and leadership.</p>
+          </div>
+          <div class="glass-tile">
+            <span class="milestone-highlight">139K+</span>
+            <h4>Organic Audience Reach</h4>
+            <p>Proven digital strategy and brand storytelling growth across managed social platforms.</p>
+          </div>
+          <div class="glass-tile">
+            <span class="milestone-highlight">5-in-1</span>
+            <h4>Hybrid Technical Stack</h4>
+            <p>Fullstack Code, AI Automation, Data Science, Web UI/UX, and Graphic Design under one roof.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGH-CONTRAST CONTACT SECTION -->
+  <section class="section-slate" id="contact">
+    <div class="container">
+      <div class="contact-navy-box reveal">
+        <div class="box-cross box-cross-tl" aria-hidden="true">+</div>
+        <div class="box-cross box-cross-br" aria-hidden="true">+</div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="pill-emerald">Start a Conversation</span>
+            <h2>Have a project, dataset, or AI idea? Let's bring it to life.</h2>
+            <p>Reach out directly via email or WhatsApp, or send a quick project brief using the form.</p>
+
+            <div class="direct-contact-list">
+              <div class="contact-item">
+                <span class="contact-label">Email Address</span>
+                <div class="copy-row">
+                  <a href="mailto:doreneakiru@gmail.com" class="contact-value">doreneakiru@gmail.com</a>
+                  <button type="button" class="copy-btn" id="copyEmailBtn">Copy Email</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Phone / WhatsApp</span>
+                <a href="tel:+254759207967" class="contact-value">+254 759 207 967</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="jane@company.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service" required>
+                <option value="Fullstack Development">Fullstack Development (Python, PHP, React, Node.js)</option>
+                <option value="AI Integration & Automation">AI Integration & Workflow Automation</option>
+                <option value="Data Analysis">Data Analysis & Reporting Dashboards</option>
+                <option value="Web Design">Web Design & UI/UX</option>
+                <option value="Graphic Design">Graphic Design & Brand Identity</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me briefly about your goals, timeline, or idea..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-emerald btn-full">Send Message</button>
+            <p class="form-status" id="formStatus"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DARK/NAVY FOOTER (MATCHING HEADER & HERO) -->
+  <footer class="site-footer">
+    <div class="box-cross box-cross-tl" aria-hidden="true">+</div>
+    <div class="box-cross box-cross-tr" aria-hidden="true">+</div>
+    <div class="container footer-container">
+      <div>
+        <a href="#hero" class="brand-logo">Vivian Dorene <span>Akiru</span></a>
+        <p class="footer-tagline">Fullstack Developer • AI Specialist • Data Analyst • Designer</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/doreneakiru-cyber" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://behance.net" target="_blank" rel="noopener">Behance</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Vivian Dorene Akiru. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAILS & SCREENSHOT LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close modal">×</button>
+      <span class="pill-navy" id="modalCategory">Category</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p class="modal-stack" id="modalStack"></p>
+      <p class="modal-desc" id="modalDescription"></p>
+      <img id="modalImage" class="modal-lightbox-img" src="" alt="Screenshot preview" style="display: none;" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
