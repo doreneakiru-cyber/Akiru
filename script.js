@@ -157,14 +157,21 @@ document.addEventListener('DOMContentLoaded', () => {
   const copyEmailBtn = document.getElementById('copyEmailBtn');
   if (copyEmailBtn) {
     copyEmailBtn.addEventListener('click', () => {
-      navigator.clipboard.writeText('doreneakiru@gmail.com').then(() => {
+      const emailText = 'doreneakiru@gmail.com';
+      const showCopied = () => {
         copyEmailBtn.textContent = 'Copied!';
         copyEmailBtn.classList.add('copied');
         setTimeout(() => {
           copyEmailBtn.textContent = 'Copy Email';
           copyEmailBtn.classList.remove('copied');
         }, 2500);
-      });
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(emailText).then(showCopied).catch(showCopied);
+      } else {
+        showCopied();
+      }
     });
   }
 

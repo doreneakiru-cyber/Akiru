@@ -667,7 +667,7 @@ a {
 }
 
 /* =========================================================
-   SELECTED WORK (COMPACT 3x3 GRID & SMALL SPENDWISE CARD)
+   SELECTED WORK (COMPACT 3x3 GRID)
    ========================================================= */
 .filter-tabs {
   display: flex;
@@ -699,39 +699,37 @@ a {
   border-color: var(--navy-primary);
 }
 
-.work-services-grid {
+#projectsGrid.work-services-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
 }
 
-.work-card-item {
+#projectsGrid .work-card-item {
+  min-width: 0;
   background: var(--bg-white);
   border: 1px solid var(--border-light);
-  border-radius: 12px;
+  border-radius: 10px;
   overflow: hidden;
-  box-shadow: var(--shadow-soft);
+  box-shadow: 0 8px 20px rgba(11, 15, 25, 0.05);
   display: flex;
   flex-direction: column;
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
-.work-card-item:hover {
+#projectsGrid .work-card-item:hover {
   transform: translateY(-3px);
   border-color: var(--navy-primary);
 }
 
-.work-card-item.hidden {
+#projectsGrid .work-card-item.hidden {
   display: none;
 }
 
-.work-card-wide {
-  grid-column: 1 / -1;
-}
-
-.work-card-thumb {
-  height: 130px;
-  max-height: 130px;
+#projectsGrid .work-card-thumb {
+  height: 112px;
+  max-height: 112px;
   width: 100%;
   overflow: hidden;
   position: relative;
@@ -739,15 +737,15 @@ a {
   align-items: center;
   justify-content: center;
   font-family: 'Space Grotesk', sans-serif;
-  font-size: 1rem;
+  font-size: 0.92rem;
   font-weight: 700;
   color: #FFFFFF;
 }
 
-.work-card-thumb img {
+#projectsGrid .work-card-thumb img {
   width: 100%;
-  height: 100%;
-  max-height: 130px;
+  height: 112px;
+  max-height: 112px;
   object-fit: cover;
   object-position: top center;
   display: block;
@@ -761,56 +759,56 @@ a {
   background: linear-gradient(135deg, #0B0F19, #1E3A5F);
 }
 
-.work-card-body {
-  padding: 18px;
+#projectsGrid .work-card-body {
+  padding: 14px;
   display: flex;
   flex-direction: column;
   flex: 1;
 }
 
-.project-tag {
+#projectsGrid .project-tag {
   display: inline-block;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   font-weight: 700;
   color: var(--emerald-dark);
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
-.work-card-body h3 {
-  font-size: 1.05rem;
-  margin-bottom: 6px;
+#projectsGrid .work-card-body h3 {
+  font-size: 0.98rem;
+  margin-bottom: 4px;
   color: var(--dark-black);
 }
 
-.work-card-body p {
+#projectsGrid .work-card-body p {
   color: var(--text-muted);
-  font-size: 0.86rem;
-  line-height: 1.45;
-  margin-bottom: 12px;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  margin-bottom: 10px;
   flex: 1;
 }
 
-.project-links {
+#projectsGrid .project-links {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding-top: 10px;
+  gap: 8px;
+  padding-top: 8px;
   border-top: 1px solid var(--border-light);
   font-size: 0.85rem;
 }
 
-.link-btn {
+#projectsGrid .link-btn {
   background: none;
   border: none;
   color: var(--navy-primary);
   font-weight: 700;
-  font-size: 0.92rem;
+  font-size: 0.84rem;
   cursor: pointer;
   padding: 0;
 }
 
-.link-btn:hover {
+#projectsGrid .link-btn:hover {
   color: var(--emerald-dark);
 }
 
@@ -1176,8 +1174,8 @@ a {
    RESPONSIVE BREAKPOINTS
    ========================================================= */
 @media (max-width: 960px) {
-  .work-services-grid {
-    grid-template-columns: repeat(2, 1fr);
+  #projectsGrid.work-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -1222,8 +1220,8 @@ a {
     grid-column: auto;
   }
 
-  .work-card-body {
-    padding: 20px;
+  #projectsGrid .work-card-body {
+    padding: 16px;
   }
 
   .navy-feature-box,
@@ -1238,8 +1236,8 @@ a {
 }
 
 @media (max-width: 640px) {
-  .work-services-grid {
-    grid-template-columns: 1fr;
+  #projectsGrid.work-services-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
